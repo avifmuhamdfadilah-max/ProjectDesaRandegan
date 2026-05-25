@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Desa Randegan</title>
+ 
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ 
+ 
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="#beranda">
+        <span class="brand-icon"><i class="bi bi-geo-alt-fill"></i></span>
+        <span class="brand-name">RANDEGAN</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+        <span class="nav-toggle-icon"><i class="bi bi-list"></i></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#beranda">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="#profil">Profil Desa</a></li>
+          <li class="nav-item"><a class="nav-link" href="#struktur">Struktur Organisasi</a></li>
+          <li class="nav-item"><a class="nav-link" href="#statistik">Statistik</a></li>
+          <li class="nav-item"><a class="nav-link" href="#umkm">UMKM</a></li>
+          <li class="nav-item"><a class="nav-link" href="#galeri">Galeri</a></li>
+          <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+ 
+  <!-- ===== HERO SECTION ===== -->
+  <section id="beranda" class="hero-section">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-particles" id="heroParticles"></div>
+    <div class="container hero-content">
+      <div class="hero-eyebrow reveal-up">Kabupaten Banjarnegara, Jawa Tengah</div>
+      <h1 class="hero-title reveal-up">
+        Desa<br><span class="text-gold">Randegan</span>
+      </h1>
+      <p class="hero-subtitle reveal-up">
+        Maju, Sejahtera, dan Berbudaya — Bersama Membangun Desa yang Lebih Baik untuk Generasi Mendatang
+      </p>
+      <div class="hero-actions reveal-up">
+        <a href="#profil" class="btn-primary-custom">
+          <span>Jelajahi Desa</span>
+          <i class="bi bi-arrow-right-circle"></i>
+        </a>
+        <a href="#kontak" class="btn-outline-custom">
+          <span>Hubungi Kami</span>
+        </a>
+      </div>
+      <div class="hero-stats reveal-up">
+        <div class="hero-stat">
+          <span class="hero-stat-num">1.259</span>
+          <span class="hero-stat-label">Penduduk</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">08</span>
+          <span class="hero-stat-label">RT / RW</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">±12</span>
+          <span class="hero-stat-label">UMKM Aktif</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Gulir ke Bawah</span>
+    </div>
+  </section>
+ 
+  <!-- ===== PROFIL DESA ===== -->
+  <section id="profil" class="section-dark">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Tentang Kami</span>
+        <h2 class="section-title">Profil <span class="text-red">Desa</span></h2>
+        <p class="section-subtitle">Mengenal lebih dalam sejarah, visi, dan misi Desa Randegan</p>
+      </div>
+ 
+      <div class="row g-5 align-items-center mt-2">
+        <div class="col-lg-6 reveal-left">
+          <div class="profil-image-wrapper">
+            <img src="galeridesa/desa.jpeg" alt="Pemandangan Desa" class="profil-img" />
+            <div class="profil-img-badge">
+              <i class="bi bi-calendar3"></i>
+              <span>Berdiri sejak<br><strong>Abad ke-18</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 reveal-right">
+          <div class="profil-content">
+            <h3 class="profil-heading">Sejarah Desa Randegan</h3>
+            <p class="profil-text">
+            Sejarah Desa Randegan bermula pada abad ke-18 saat Ki Demang Ki Ageng Selomanik kalah bertempur melawan Kademangan Jepara. Dalam pelariannya ke arah barat, beliau beserta pasukannya berhenti untuk beristirahat di suatu tempat yang aman. Sebelum pergi, Ki Demang berpesan kepada penghuni setempat bernama Ki Wala bahwa kelak jika zaman sudah ramai, wilayah tempat mereka bersandar (mandeg) tersebut dinamakan Randegan.
+            <p class="profil-text">
+             Ki Demang Selomanik kemudian melanjutkan perjalanan hingga wafat di Kutaringin, Banjarnegara. Sementara itu, Ki Wala menjadi tokoh yang membabat alas (mbubak sembung senggani) dan merintis pemukiman di Randegan hingga berkembang menjadi sebuah desa, di mana makamnya masih dihormati dan dikeramatkan oleh warga setempat hingga saat ini.
+            </p>
+ 
+            <div class="visi-misi-tabs">
+              <button class="tab-btn active" data-tab="visi">Visi</button>
+              <button class="tab-btn" data-tab="misi">Misi</button>
+              <button class="tab-btn" data-tab="lokasi">Lokasi</button>
+            </div>
+            <div class="tab-content-custom">
+              <div class="tab-pane-custom active" id="tab-visi">
+                <div class="visi-box">
+                  <i class="bi bi-eye-fill text-gold"></i>
+                  <p>​"Desa Randegan Yang Bermartabat, berkeadilan dan menjunjung Tinggi Norma Agama"</p>
+                </div>
+              </div>
+              <div class="tab-pane-custom" id="tab-misi">
+                <ul class="misi-list">
+                  <li><i class="bi bi-check-circle-fill"></i> Mengutamakan kejujuran dan mufakat dalam bermasyarakat.</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Menyediakan sarana kesehatan yang memadai untuk warga.</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Meningkatkan kualitas masyarakat dan kemandirian ekonomi.</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Mengembangkan potensi generasi muda, olahraga, dan seni.</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Mewujudkan kehidupan desa yang agamis dan berbudaya.</li>
+                </ul>
+              </div>
+              <div class="tab-pane-custom" id="tab-lokasi">
+                <div class="lokasi-info">
+                  <p><i class="bi bi-geo-alt-fill text-red"></i> Kecamatan Sigaluh, Kab. Banjarnegara, Jawa Tengah</p>
+                  <p><i class="bi bi-rulers text-gold"></i> Luas wilayah: 2,74 km²</p>
+                  <p><i class="bi bi-house-fill text-red"></i> Jumlah dusun: 1 dusun</p>
+                  <div class="map-embed mt-3">
+                  <iframe 
+                   src="https://www.google.com/maps?q=Randegan,Sigaluh,Banjarnegara,Jawa+Tengah&output=embed" 
+                   width="600" 
+                   height="450" 
+                   style="border:0;" 
+                   allowfullscreen="" 
+                   loading="lazy">
+                  </iframe>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ===== STATISTIK PENDUDUK ===== -->
+  <section id="statistik" class="section-darker">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Data Resmi</span>
+        <h2 class="section-title">Statistik <span class="text-red">Penduduk</span></h2>
+        <p class="section-subtitle">Data kependudukan Desa Randegan tahun 2026</p>
+      </div>
+ 
+      <div class="row g-4 mt-2">
+        <!-- Counter Cards -->
+        <div class="col-6 col-lg-3 reveal-up">
+          <div class="stat-card">
+            <div class="stat-icon red"><i class="bi bi-people-fill"></i></div>
+            <div class="stat-num counter" data-target="1259">0</div>
+            <div class="stat-label">Total Penduduk</div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 reveal-up" style="transition-delay:.1s">
+          <div class="stat-card">
+            <div class="stat-icon gold"><i class="bi bi-gender-male"></i></div>
+            <div class="stat-num counter" data-target="603">0</div>
+            <div class="stat-label">Laki-laki</div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 reveal-up" style="transition-delay:.2s">
+          <div class="stat-card">
+            <div class="stat-icon red"><i class="bi bi-gender-female"></i></div>
+            <div class="stat-num counter" data-target="656">0</div>
+            <div class="stat-label">Perempuan</div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 reveal-up" style="transition-delay:.3s">
+          <div class="stat-card">
+            <div class="stat-icon gold"><i class="bi bi-house-heart-fill"></i></div>
+            <div class="stat-num counter" data-target="360">0</div>
+            <div class="stat-label">Kepala Keluarga</div>
+          </div>
+        </div>
+      </div>
+ 
+      <!-- Progress Charts -->
+      <div class="row g-5 mt-4">
+        <div class="col-lg-6 reveal-left">
+          <div class="chart-card">
+            <h4 class="chart-title">Tingkat Pendidikan</h4>
+            <div class="progress-group">
+              <div class="progress-item">
+                <div class="progress-label"><span>Sarjana (S1/S2/S3)</span><span class="text-gold">1,75%</span></div>
+                <div class="progress-track"><div class="progress-fill gold" style="--w:1.75%"></div></div>
+              </div>
+              <div class="progress-item">
+                <div class="progress-label"><span>SMA / SMK</span><span class="text-red">11,60%</span></div>
+                <div class="progress-track"><div class="progress-fill red" style="--w:11.60%"></div></div>
+              </div>
+              <div class="progress-item">
+                <div class="progress-label"><span>SMP / Tidak Lulus</span><span class="text-gold">15,65%</span></div>
+                <div class="progress-track"><div class="progress-fill gold" style="--w:15.65%"></div></div>
+              </div>
+              <div class="progress-item">
+                <div class="progress-label"><span>SD / Tidak Lulus</span><span class="text-red">68,55%</span></div>
+                <div class="progress-track"><div class="progress-fill red" style="--w:68.55%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 reveal-right">
+          <div class="chart-card">
+            <h4 class="chart-title">Mata Pencaharian</h4>
+            <div class="progress-group">
+              <div class="progress-item">
+                <div class="progress-label"><span>Pertanian & Perkebunan</span><span class="text-red">36,4%</span></div>
+                <div class="progress-track"><div class="progress-fill red" style="--w:36.4%"></div></div>
+              </div>
+              <div class="progress-item">
+                <div class="progress-label"><span>Perdagangan & UMKM</span><span class="text-gold">4,2%</span></div>
+                <div class="progress-track"><div class="progress-fill gold" style="--w:4.2%"></div></div>
+              </div>
+              <div class="progress-item">
+                <div class="progress-label"><span>PNS / TNI / Polri</span><span class="text-red">16,5%</span></div>
+                <div class="progress-track"><div class="progress-fill red" style="--w:16.5%"></div></div>
+              </div>
+              <div class="progress-item">
+                <div class="progress-label"><span>Lainnya</span><span class="text-gold">42,9%</span></div>
+                <div class="progress-track"><div class="progress-fill gold" style="--w:42.9%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+ 
+        <!-- Pie-like Donut Chart via Canvas -->
+        <div class="col-lg-12 reveal-up">
+          <div class="chart-card">
+            <h4 class="chart-title text-center">Distribusi Usia Penduduk</h4>
+            <div class="age-chart-wrapper">
+              <canvas id="ageChart" width="300" height="300"></canvas>
+              <div class="age-legend">
+                <div class="legend-item"><span class="dot red"></span>0–14 tahun (Anak): <strong>19,9%</strong></div>
+                <div class="legend-item"><span class="dot gold"></span>15–35 tahun (Muda): <strong>22,1%</strong></div>
+                <div class="legend-item"><span class="dot lightred"></span>36–60 tahun (Dewasa): <strong>18,9%</strong></div>
+                <div class="legend-item"><span class="dot gray"></span>60+ tahun (Lansia): <strong>39,1%</strong></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ===== STRUKTUR ORGANISASI ===== -->
+<section id="struktur" class="section-dark">
+  <div class="container">
+    <div class="section-header reveal-up">
+      <span class="section-tag">Perangkat Desa</span>
+      <h2 class="section-title">Struktur <span class="text-red">Organisasi</span></h2>
+      <p class="section-subtitle">Perangkat pemerintahan Desa Randegan periode 2020–2027</p>
+    </div>
+
+    <!-- Kepala Desa -->
+    <div class="row justify-content-center mt-4">
+      <div class="col-md-4 col-lg-3 reveal-up">
+        <div class="org-card kepala">
+          <div class="org-photo-wrap">
+            <img src="FotoPerangkatDesa/SukoAsmoro.jpeg" alt="Kepala Desa">
+            <div class="org-glow"></div>
+          </div>
+          <div class="org-info">
+            <span class="org-jabatan">Kepala Desa</span>
+            <h5 class="org-nama">Suko Asmoro</h5>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Struktur Anggota -->
+    <div class="row justify-content-center mt-4 g-4">
+
+      <!-- 1 -->
+      <div class="col-md-4 col-lg-3 reveal-up">
+        <div class="org-card">
+          <div class="org-photo-wrap">
+            <img src="FotoPerangkatDesa/Widarohmi.jpeg" alt="Sekertaris">
+          </div>
+          <div class="org-info">
+            <span class="org-jabatan">Sekretaris Desa</span>
+            <h5 class="org-nama">Widarohmi</h5>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="col-md-4 col-lg-3 reveal-up">
+        <div class="org-card">
+          <div class="org-photo-wrap">
+            <img src="FotoPerangkatDesa/Sriyati.jpeg" alt="Kaur TU dan Umum">
+          </div>
+          <div class="org-info">
+            <span class="org-jabatan">Kaur TU dan Umum</span>
+            <h5 class="org-nama">Sriyati</h5>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="col-md-4 col-lg-3 reveal-up">
+        <div class="org-card">
+          <div class="org-photo-wrap">
+            <img src="FotoPerangkatDesa/AgusSuyono.jpeg" alt="Kaur Keuangan">
+          </div>
+          <div class="org-info">
+            <span class="org-jabatan">Kaur Keuangan</span>
+            <h5 class="org-nama">Agus Suyono</h5>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="col-md-4 col-lg-3 reveal-up">
+        <div class="org-card">
+          <div class="org-photo-wrap">
+            <img src="FotoPerangkatDesa/NurainiDyah.p.jpeg" alt="Kaur Perencanaan">
+          </div>
+          <div class="org-info">
+            <span class="org-jabatan">Kaur Perencanaan</span>
+            <h5 class="org-nama">Nuraini Diyah P</h5>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="col-md-4 col-lg-3 reveal-up">
+        <div class="org-card">
+          <div class="org-photo-wrap">
+            <img src="FotoPerangkatDesa/Giat.jpeg" alt="Kasi Pemerintahan">
+          </div>
+          <div class="org-info">
+            <span class="org-jabatan">Kasi Pemerintahan</span>
+            <h5 class="org-nama">Giat</h5>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="col-md-4 col-lg-3 reveal-up">
+        <div class="org-card">
+          <div class="org-photo-wrap">
+            <img src="FotoPerangkatDesa/YuhriDwiSatoso.jpeg" alt="Kasi Kesejahteraan">
+          </div>
+          <div class="org-info">
+            <span class="org-jabatan">Kasi Kesejahteraan</span>
+            <h5 class="org-nama">Yuhri Dwi Santoso</h5>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7 -->
+      <div class="col-md-4 col-lg-3 reveal-up">
+        <div class="org-card">
+          <div class="org-photo-wrap">
+            <img src="FotoPerangkatDesa/Waluyo.jpeg" alt="Kepala Dususn">
+          </div>
+          <div class="org-info">
+            <span class="org-jabatan">Kepala Dusun</span>
+            <h5 class="org-nama">Waluyo</h5>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8 -->
+      <div class="col-md-4 col-lg-3 reveal-up">
+        <div class="org-card">
+          <div class="org-photo-wrap">
+            <img src="FotoPerangkatDesa/DeviSafitri.jpeg" alt="Kasi Pelayanan">
+          </div>
+          <div class="org-info">
+            <span class="org-jabatan">Kasi Pelayanan</span>
+            <h5 class="org-nama">Devi Safitri</h5>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- ===== UMKM ===== -->
+  <section id="umkm" class="section-darker">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Ekonomi Lokal</span>
+        <h2 class="section-title">UMKM <span class="text-red">Unggulan</span></h2>
+        <p class="section-subtitle">Produk dan usaha lokal kebanggaan Desa Randegan</p>
+      </div>
+ 
+      <!-- Filter -->
+      <div class="umkm-filter reveal-up">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="kuliner">Kuliner</button>
+        <button class="filter-btn" data-filter="kerajinan">Kerajinan</button>
+        <button class="filter-btn" data-filter="elektronik">Elektronik</button>
+         <button class="filter-btn" data-filter="sembako">Sembako</button>
+      </div>
+ 
+      <div class="row g-4 mt-2" id="umkmGrid">
+        <!-- Card UMKM 1 -->
+        <div class="col-md-6 col-lg-4 umkm-item reveal-up" data-cat="kuliner">
+          <div class="umkm-card">
+            <div class="umkm-img-wrap">
+              <img src="umkm/seblak.jpeg" alt="Seblak Mbak Faroh" />
+              <span class="umkm-badge">Kuliner</span>
+            </div>
+            <div class="umkm-body">
+              <h5>Seblak dan Klonyom Mbak Faroh</h5>
+              <p>Seblak dengan rasa gurih, pedas, dan nikmat, dipadukan bumbu khas yang menggugah selera.</p>
+              <div class="umkm-footer">
+                <span><i class="bi bi-person-fill"></i> Faroh</span>
+                <a href="#" class="btn-detail">Detail <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+ 
+        <!-- Card UMKM 2 -->
+        <div class="col-md-6 col-lg-4 umkm-item reveal-up" data-cat="kerajinan" style="transition-delay:.1s">
+          <div class="umkm-card">
+            <div class="umkm-img-wrap">
+              <img src="umkm/kerajinan.jpeg" alt="kerajian" />
+              <span class="umkm-badge gold">Kerajinan</span>
+            </div>
+            <div class="umkm-body">
+              <h5>Kerajinan Anyaman Topi</h5>
+              <p>Kerajinan Anyaman Topi dengan desain unik dan menarik, dibuat dari anyaman berkualitas yang nyaman digunakan dan bernilai seni tinggi.</p>
+              <div class="umkm-footer">
+                <span><i class="bi bi-person-fill"></i> Mbah Ali</span>
+                <a href="#" class="btn-detail">Detail <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+ 
+        <!-- Card UMKM 3 -->
+        <div class="col-md-6 col-lg-4 umkm-item reveal-up" data-cat="kuliner" style="transition-delay:.2s">
+          <div class="umkm-card">
+            <div class="umkm-img-wrap">
+              <img src="umkm/gorengan.jpeg" alt="Gorengan" />
+              <span class="umkm-badge">Kuliner</span>
+            </div>
+            <div class="umkm-body">
+              <h5>Aneka Gorengan</h5>
+              <p>Aneka Gorengan lezat dan nikmat</p>
+              <div class="umkm-footer">
+                <span><i class="bi bi-person-fill"></i> Sudiro </span>
+                <a href="#" class="btn-detail">Detail <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+ 
+        <!-- Card UMKM 4 -->
+        <div class="col-md-6 col-lg-4 umkm-item reveal-up" data-cat="kuliner" style="transition-delay:.1s">
+          <div class="umkm-card">
+            <div class="umkm-img-wrap">
+              <img src="umkm/mieayam.jpeg" alt="Mie Ayam" />
+              <span class="umkm-badge">Kuliner</span>
+            </div>
+            <div class="umkm-body">
+              <h5>Mie Ayam Minem</h5>
+              <p>Mie Ayam dengan rasa gurih dan lezat, dipadukan topping ayam berbumbu khas yang menggugah selera.</p>
+              <div class="umkm-footer">
+                <span><i class="bi bi-person-fill"></i> ibu Minem</span>
+                <a href="#" class="btn-detail">Detail <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+ 
+        <!-- Card UMKM 5 -->
+        <div class="col-md-6 col-lg-4 umkm-item reveal-up" data-cat="elektronik" style="transition-delay:.2s">
+          <div class="umkm-card">
+            <div class="umkm-img-wrap">
+              <img src="umkm/konter.jpeg" alt="Jasa Digital" />
+              <span class="umkm-badge gold">Elektronik</span>
+            </div>
+            <div class="umkm-body">
+              <h5>Setya Cell</h5>
+              <p>Menjual Handphone baru dan second serta aksesoris handphone.</p>
+              <div class="umkm-footer">
+                <span><i class="bi bi-person-fill"></i> Setya Cell</span>
+                <a href="#" class="btn-detail">Detail <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+ 
+        <!-- Card UMKM 6 -->
+        <div class="col-md-6 col-lg-4 umkm-item reveal-up" data-cat="sembako" style="transition-delay:.3s">
+          <div class="umkm-card">
+            <div class="umkm-img-wrap">
+              <img src="umkm/warung1.jpeg" alt="Sembako" />
+              <span class="umkm-badge">Sembako</span>
+            </div>
+            <div class="umkm-body">
+              <h5>Toko Sembako Laris Manis</h5>
+              <p>Menjual Sembako untuk keoerluan keluarga</p>
+              <div class="umkm-footer">
+                <span><i class="bi bi-person-fill"></i>Pak Waslam</span>
+                <a href="#" class="btn-detail">Detail <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ===== GALERI ===== -->
+  <section id="galeri" class="section-dark">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Dokumentasi</span>
+        <h2 class="section-title">Galeri <span class="text-red">Desa</span></h2>
+        <p class="section-subtitle">Momen-momen indah kehidupan dan kegiatan di Desa Randegan</p>
+      </div>
+ 
+      <div class="gallery-grid reveal-up" id="galleryGrid">
+        <div class="gallery-item" data-src="galeridesa/malam takbiran.jpeg">
+          <img src="galeridesa/malam takbiran.jpeg" alt="Malam Takbiran" />
+          <div class="gallery-overlay"><i class="bi bi-zoom-in"></i><span>Malam Takbiran</span></div>
+        </div>
+        <div class="gallery-item" data-src="galeridesa/Pemandangan alam.jpeg">
+          <img src="galeridesa/Pemandangan alam.jpeg" alt="Pemandangan" />
+          <div class="gallery-overlay"><i class="bi bi-zoom-in"></i><span>Pemandangan</span></div>
+        </div>
+        <div class="gallery-item tall" data-src="galeridesa/lomba hias rt.jpeg">
+          <img src="galeridesa/lomba hias rt.jpeg" alt="Kegiatan Warga" />
+          <div class="gallery-overlay"><i class="bi bi-zoom-in"></i><span>Hasil karya warga RT dalam lomba dekorasi kampung pada Hut RI ke 80</span></div>
+        </div>
+        <div class="gallery-item" data-src="galeridesa/pengajian.jpeg">
+          <img src="galeridesa/pengajian.jpeg" alt="Pengajian" />
+          <div class="gallery-overlay"><i class="bi bi-zoom-in"></i><span>Pengajian Isra Mi'raj</span></div>
+        </div>
+        <div class="gallery-item wide" data-src="galeridesa/agustusan.jpeg">
+          <img src="galeridesa/agustusan.jpeg"alt="lomba" />
+          <div class="gallery-overlay"><i class="bi bi-zoom-in"></i><span>Lomba Agustusan</span></div>
+        </div>
+        <div class="gallery-item" data-src="galeridesa/gotongroyong.jpeg">
+          <img src="galeridesa/gotongroyong.jpeg" alt="Kerajinan Batik" />
+          <div class="gallery-overlay"><i class="bi bi-zoom-in"></i><span>Kegiatan Gotong Royong Pemuda Desa</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ===== LIGHTBOX ===== -->
+  <div id="lightbox" class="lightbox">
+    <button class="lightbox-close" id="lightboxClose"><i class="bi bi-x-lg"></i></button>
+    <button class="lightbox-prev" id="lightboxPrev"><i class="bi bi-chevron-left"></i></button>
+    <button class="lightbox-next" id="lightboxNext"><i class="bi bi-chevron-right"></i></button>
+    <div class="lightbox-img-wrap">
+      <img src="" alt="" id="lightboxImg" />
+    </div>
+  </div>
+ 
+  <!-- ===== KONTAK ===== -->
+  <section id="kontak" class="section-darker">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Hubungi Kami</span>
+        <h2 class="section-title">Kontak & <span class="text-red">Pengaduan</span></h2>
+        <p class="section-subtitle">Sampaikan aspirasi dan laporan Anda kepada kami</p>
+      </div>
+ 
+      <div class="row g-5 mt-2">
+        <!-- Info Kontak -->
+        <div class="col-lg-5 reveal-left">
+          <div class="kontak-info">
+            <h4>Kantor Desa Randegan</h4>
+            <div class="kontak-item">
+              <div class="kontak-icon"><i class="bi bi-geo-alt-fill"></i></div>
+              <div>
+                <strong>Alamat</strong>
+                <p>Jl. Raya Randegan Km 16, Kecamatan Sigaluh, Kabupaten Banjarnegara, Jawa Tengah, Kode Pos 53481`</p>
+              </div>
+            </div>
+            <div class="kontak-item">
+              <div class="kontak-icon"><i class="bi bi-telephone-fill"></i></div>
+              <div>
+                <strong>Telepon</strong>
+                <p>02863303442</p>
+              </div>
+            </div>
+            <div class="kontak-item">
+              <div class="kontak-icon"><i class="bi bi-envelope-fill"></i></div>
+              <div>
+                <strong>Email</strong>
+                <p>randeganpemdes@gmail.com</p>
+              </div>
+            </div>
+ 
+            <div class="sosmed-links mt-4">
+              <span>Ikuti Kami:</span>
+              <a href="https://www.facebook.com/share/18iKQMkFLg/" class="sosmed-btn"><i class="bi bi-facebook"></i></a>
+              <a href="https://www.instagram.com/pemdes_randegansigaluh?igsh=MWFxeWd5MHByZGI1MQ==" class="sosmed-btn"><i class="bi bi-instagram"></i></a>
+              <a href="https://youtube.com/@pemdesdesarandegan?si=_60BJ07hnNDUsIJo" class="sosmed-btn"><i class="bi bi-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+ 
+        <!-- Form -->
+        <div class="col-lg-7 reveal-right">
+          <div class="form-glass">
+            <h4 class="form-title">Kirim Pengaduan / Pesan</h4>
+            <div id="contactForm">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <div class="form-group-custom">
+                    <label>Nama Lengkap <span class="text-red">*</span></label>
+                    <input type="text" id="fNama" class="input-custom" placeholder="Masukkan nama Anda" />
+                    <span class="err-msg" id="errNama"></span>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="form-group-custom">
+                    <label>Email <span class="text-red">*</span></label>
+                    <input type="email" id="fEmail" class="input-custom" placeholder="email@contoh.com" />
+                    <span class="err-msg" id="errEmail"></span>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="form-group-custom">
+                    <label>Nomor HP <span class="text-red">*</span></label>
+                    <input type="tel" id="fHp" class="input-custom" placeholder="08xxxxxxxxxx" />
+                    <span class="err-msg" id="errHp"></span>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="form-group-custom">
+                    <label>Pesan / Pengaduan <span class="text-red">*</span></label>
+                    <textarea id="fPesan" class="input-custom" rows="5" placeholder="Tulis pesan atau pengaduan Anda..."></textarea>
+                    <span class="err-msg" id="errPesan"></span>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <button type="button" class="btn-submit-custom" id="submitBtn" onclick="submitForm()">
+                    <i class="bi bi-send-fill"></i>
+                    <span>Kirim Pesan</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+ 
+            <!-- Success Message -->
+            <div id="successMsg" style="display:none;">
+              <div class="success-box">
+                <div class="success-icon"><i class="bi bi-check-circle-fill"></i></div>
+                <h4>Pesan Berhasil Dikirim!</h4>
+                <p>Terima kasih. Tim kami akan segera menghubungi Anda dalam 1×24 jam kerja.</p>
+                <button onclick="resetForm()" class="btn-outline-custom mt-3">Kirim Pesan Lain</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-4">
+            <div class="footer-brand">
+              <span class="brand-icon"><i class="bi bi-geo-alt-fill"></i></span>
+              <span class="brand-name">RANDEGAN</span>
+            </div>
+            <p class="footer-desc">Pemerintah Desa Randegan berkomitmen untuk memberikan pelayanan terbaik demi kesejahteraan masyarakat.</p>
+            <div class="footer-sosmed">
+              <a href="https://www.facebook.com/share/18iKQMkFLg/" class="sosmed-btn"><i class="bi bi-facebook"></i></a>
+              <a href="https://www.instagram.com/pemdes_randegansigaluh?igsh=MWFxeWd5MHByZGI1MQ==" class="sosmed-btn"><i class="bi bi-instagram"></i></a>
+              <a href="https://youtube.com/@pemdesdesarandegan?si=_60BJ07hnNDUsIJo" class="sosmed-btn"><i class="bi bi-youtube"></i></a>
+            </div>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h6 class="footer-heading">Navigasi</h6>
+            <ul class="footer-links">
+              <li><a href="#beranda">Beranda</a></li>
+              <li><a href="#profil">Profil Desa</a></li>
+              <li><a href="#struktur">Struktur Org.</a></li>
+              <li><a href="#statistik">Statistik</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h6 class="footer-heading">Layanan</h6>
+            <ul class="footer-links">
+              <li><a href="#umkm">UMKM</a></li>
+              <li><a href="#galeri">Galeri</a></li>
+              <li><a href="#kontak">Kontak</a></li>
+              <li><a href="#kontak">Pengaduan</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-4">
+            <h6 class="footer-heading">Informasi Cepat</h6>
+            <div class="footer-info">
+              <p><i class="bi bi-geo-alt-fill"></i> Kec. Sigaluh, Kab. Banjarnegara</p>
+              <p><i class="bi bi-telephone-fill"></i> 02863303442</p>
+              <p><i class="bi bi-clock-fill"></i> Senin–Jumat, 08.00–15.00 WIB</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 Pemerintah Desa Randegan. Seluruh hak cipta dilindungi.</p>
+        <p>Dibuat dengan <i class="bi bi-heart-fill text-red"></i> oleh Tim Digital Desa</p>
+      </div>
+    </div>
+  </footer>
+ 
+  <!-- Back to Top -->
+  <button id="backToTop" class="back-to-top"><i class="bi bi-arrow-up"></i></button>
+ 
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
